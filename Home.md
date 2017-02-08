@@ -1,5 +1,6 @@
 Welcome to the EnterpriseAppSettings wiki!
 
-1. [[Create the database]]
-2. [[Setting up the .NET WebAPI Service]]
-
+1. [[What is the Enterprise App Settings?]]
+2. [[Create the database]]
+3. [[Setting up the .NET WebAPI Service]]
+4. [[Setting up the .NET MVC Admin UI]]
